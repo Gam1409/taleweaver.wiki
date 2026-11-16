@@ -46,6 +46,6 @@ arbitrary third-party references inside opaque namespaces. Review copied seed
 relationships against the target adventure before activation or public-copy
 preparation. See the [runtime contract](specs--agent-runtime).
 
-The format owner is [`entity_bundle.py`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/entity_bundle.py);
+The format owner is [`entity_bundle.py`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/entity_bundle.py);
 template mapping and reference warnings live in
-[`entity_transfer_service.py`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/api/routes/adventures/entity_transfer_service.py).
+[`entity_transfer_service.py`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/api/routes/adventures/entity_transfer_service.py).

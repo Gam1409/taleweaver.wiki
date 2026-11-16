@@ -80,6 +80,19 @@ and historical reports. Local agent tooling is optional.
    - Prefer the smallest coherent change that satisfies the requirement. A new
      framework, service or registry is not the default solution.
 
+7. **Subsystem Ownership and Contracts (Owner Requirement)**:
+   - Follow the [subsystem responsibility standard](engineering--subsystem-contracts).
+     Identify the producer, consumers, authoritative state owner and permitted
+     side effects before changing an integration.
+   - Use the existing owner's validated operations and audience-specific views.
+     Shared SQL storage or a mutable Python object does not authorize another
+     subsystem to rewrite its state. Model proposals and generated assets do not
+     become world facts by themselves.
+   - Preserve input/output, failure, budget and lifecycle contracts for local
+     changes. When a contract changes, update affected producers, consumers,
+     documentation and meaningful boundary tests together. Do not hide a breaking
+     change in a provider, prompt, UI or helper refactor.
+
 ---
 
 ## 1. Portable project references
@@ -89,10 +102,11 @@ Python, TypeScript, testing, security and migration rules. They are authoritativ
 on every machine; an ignored `.agents/` directory is optional local tooling.
 
 - [Turn pipeline](diagrams--game-session-loop)
+- [Subsystem responsibilities and contracts](engineering--subsystem-contracts)
 - [Adventure format](specs--adventure-format)
 - [Living World architecture](living-world-architecture)
 - [NPC Personality pilot](chpm-pilot)
-- [Database inspector](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/scripts/inspect_state.py): list-adventures, show-adventure,
+- [Database inspector](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/scripts/inspect_state.py): list-adventures, show-adventure,
   list-sessions and show-session; use it before changing state logic.
 
 ## 2. Local tools

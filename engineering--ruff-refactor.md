@@ -4,7 +4,7 @@
 > **Historical refactor validation snapshot.** The findings, branch names, test counts, failing
 > baselines and browser observations below describe the reviewed revision. They
 > are not current release status or a claim that later changes were retested. See
-> [current engine boundary](engineering--engine-boundary) and [current CI workflow](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/.github/workflows/ci.yml) for active contracts.
+> [current engine boundary](engineering--engine-boundary) and [current CI workflow](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/.github/workflows/ci.yml) for active contracts.
 
 The full CI command (`ruff check backend scripts`) reported 363 findings on
 `4bc659ce`. The final `inspect_state.py` warning was one finding, not the cause
@@ -84,6 +84,6 @@ unchanged; no general security or complexity rule was disabled.
 
 At the reviewed revision, the workflow suppressed pytest failures with `|| true`.
 A green run from that baseline did not establish passing tests. The current
-[CI workflow](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/.github/workflows/ci.yml) reports separate lint, type, test,
+[CI workflow](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/.github/workflows/ci.yml) reports separate lint, type, test,
 frontend and optional-Concordia jobs and propagates test failures. Neither a
 historical nor a current offline run establishes live-model quality.

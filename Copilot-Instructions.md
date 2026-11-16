@@ -24,6 +24,9 @@ Please adhere to the following rules for all implementations to ensure high code
     * When introducing new features, refactoring, or extending functionality in these domains, extract logic into dedicated sub-packages, service classes, or handler modules (e.g., `backend/api/routes/adventures/services/`, `backend/engine/handlers/`).
     * Separate route definitions (HTTP mapping, input validation) from business logic, database queries, and external service calls.
 
+* **Subsystem Responsibilities and Contracts:**
+  * Follow the [project standard](engineering--subsystem-contracts) for state ownership, permitted effects, integration contracts and change validation. It is the shared reference for both human contributors and coding agents. Local changes must retain their integration contract; changes to that contract must update the affected owners and consumers together.
+
 * **Control Flow & Anti-Nesting Guidelines (No Deep `if` Pyramids):**
   * **Maximum Nesting Depth:** Strict limit of **2 nesting levels** (at most 3 in rare algorithmic scenarios). Deeply nested code is a primary source of bugs and poor maintainability.
   * **Guard Clauses / Early Returns:** Always invert conditions and exit early rather than wrapping the rest of the function in an indented block.
@@ -201,7 +204,7 @@ To prevent terminal commands executed by AI agents (like the Gemini agent in Ant
 
 ## 9. Game Turn Loop & Mechanics Pipeline
 
-The [turn manager](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/gameplay/manager.py) dispatches according to mode and intent. The Pass 1/1.5/2 outline below describes the mechanical path; it is not a universal VN sequence. Use the [current turn diagrams](diagrams--game-session-loop) and [narration boundaries](engineering--narration-flow) when changing orchestration.
+The [turn manager](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/gameplay/manager.py) dispatches according to mode and intent. The Pass 1/1.5/2 outline below describes the mechanical path; it is not a universal VN sequence. Use the [current turn diagrams](diagrams--game-session-loop) and [narration boundaries](engineering--narration-flow) when changing orchestration.
 
 * **Pass 1 (Mechanics Check)**:
   * The LLM mechanics model processes the user prompt and suggests state changes (e.g. changing exit locks, switch states, opening containers, updating inventories).

@@ -8,9 +8,9 @@ API, not the NPC agent's memory/tool API; JSON in a private notebook is never ru
 as a script.
 
 The implementation reference is
-[`context.py`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/scripting/context.py), with dispatch in
-[`runner.py`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/scripting/runner.py) and interpreter limits in
-[`sandbox.py`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/scripting/sandbox.py). The fork does not expose
+[`context.py`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/scripting/context.py), with dispatch in
+[`runner.py`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/scripting/runner.py) and interpreter limits in
+[`sandbox.py`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/scripting/sandbox.py). The fork does not expose
 every API from newer upstream releases: for example, `tw.dialog`, `tw.party` and
 arbitrary provider/network calls are not provided by this context.
 

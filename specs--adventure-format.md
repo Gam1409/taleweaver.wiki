@@ -3,7 +3,7 @@
 
 This reference describes authored adventure blueprints in the current fork.
 The canonical writer is
-[`AdventureExporter.build_full_manifest`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/adventure_exporter.py).
+[`AdventureExporter.build_full_manifest`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/adventure_exporter.py).
 The generated `WorldManifesto` and the simplified authoring/import DTO are related
 inputs, not identical copies of this export envelope.
 
@@ -108,7 +108,7 @@ VN normalizes RPG combat, quests, awards, sequences and mechanical ending gates
 out of its template. It still supports structured progression and persistent
 world/item state. See [VN mode](visual-novel-mode),
 [VN time](vn-time-passages) and
-[the mode policy](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/core/game_modes.py).
+[the mode policy](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/core/game_modes.py).
 
 ## Protagonist and NPCs
 

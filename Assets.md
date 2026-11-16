@@ -7,17 +7,17 @@ Original developer: **Jean Schmitz**. Fork creator and maintainer: **Anton Kupri
 
 ## Branding and story artwork
 
-- The fork owner's [VisualNovel PNG](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/branding/visualnovel.png) is the default
-  source for desktop icons in [build_desktop.py](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/scripts/build_desktop.py).
+- The fork owner's [VisualNovel PNG](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/branding/visualnovel.png) is the default
+  source for desktop icons in [build_desktop.py](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/scripts/build_desktop.py).
   The login screen uses its copy under
-  [frontend branding assets](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/src/assets/branding/visualnovel.png).
-  The repository also retains the [JPG](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/branding/visualnovel.jpg).
+  [frontend branding assets](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/src/assets/branding/visualnovel.png).
+  The repository also retains the [JPG](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/branding/visualnovel.jpg).
 - The original asset notes credit Black Forest Labs FLUX and OpenAI image APIs
   for generated imagery and Recraft for assisted vector work. These tool names
   identify production methods; they do not establish a universal public-domain
   license for every image. Consult the containing adventure and individual notices.
 - Shipped default/sample adventure archives declare **CC BY-NC 4.0** in their
-  manifests. The [combat test adventure](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/adventures/default/combat_test_adventure.adv)
+  manifests. The [combat test adventure](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/adventures/default/combat_test_adventure.adv)
   declares **MIT** and credits Antigravity. Community packages can declare other
   licenses; catalog installation and compatible export retain their attribution.
 - Account-avatar fallbacks request DiceBear's `avataaars` style. These are external
@@ -32,14 +32,14 @@ individual notice.
 
 ## Icons and browser libraries
 
-- **Lucide:** [bundled ISC / MIT notice](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/licenses/lucide-vue-next-LICENSE.txt).
-- **RPG Awesome:** [bundled upstream notice](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/fonts/licenses/RPG-AWESOME-LICENSE.md)
+- **Lucide:** [bundled ISC / MIT notice](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/licenses/lucide-vue-next-LICENSE.txt).
+- **RPG Awesome:** [bundled upstream notice](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/fonts/licenses/RPG-AWESOME-LICENSE.md)
   is BSD 2-Clause, copyright 2014 Daniela Howe. Component headers and font metadata
   contain differing MIT/OFL notices. Preserve those notices rather than treating
   this summary as a replacement license for the font, CSS or individual artwork.
 - Other shipped browser-library notices are listed in
-  [licenseCatalog.ts](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/src/utils/licenseCatalog.ts) and bundled under
-  [assets/licenses](https://github.com/Gam1409/taleweaver/tree/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/licenses). The portal's **Licenses**
+  [licenseCatalog.ts](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/src/utils/licenseCatalog.ts) and bundled under
+  [assets/licenses](https://github.com/Gam1409/taleweaver/tree/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/licenses). The portal's **Licenses**
   window displays those local texts.
 
 ## Fonts
@@ -48,23 +48,23 @@ The following families ship local license texts under **SIL Open Font License 1.
 
 | Family | Bundled notice |
 | --- | --- |
-| Acme | [ACME-LICENSE.txt](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/fonts/licenses/ACME-LICENSE.txt) |
-| Newsreader | [NEWSREADER-LICENSE.txt](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/fonts/licenses/NEWSREADER-LICENSE.txt) |
-| Orbitron | [ORBITRON-LICENSE.txt](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/fonts/licenses/ORBITRON-LICENSE.txt) |
-| Press Start 2P | [PRESS-START-2P-LICENSE.txt](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/fonts/licenses/PRESS-START-2P-LICENSE.txt) |
-| Alegreya Sans | [OFL.txt](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/fonts/session/alegreya-sans/OFL.txt) |
-| Baloo Bhaijaan 2 | [OFL.txt](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/fonts/session/baloo-bhaijaan-2/OFL.txt) |
-| M PLUS Rounded 1c | [OFL.txt](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/fonts/session/m-plus-rounded-1c/OFL.txt) |
-| Noto Sans SC | [OFL.txt](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/fonts/session/noto-sans-sc/OFL.txt) |
-| Noto Sans TC | [OFL.txt](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/fonts/session/noto-sans-tc/OFL.txt) |
-| Noto Sans KR | [OFL.txt](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/fonts/session/noto-sans-kr/OFL.txt) |
+| Acme | [ACME-LICENSE.txt](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/fonts/licenses/ACME-LICENSE.txt) |
+| Newsreader | [NEWSREADER-LICENSE.txt](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/fonts/licenses/NEWSREADER-LICENSE.txt) |
+| Orbitron | [ORBITRON-LICENSE.txt](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/fonts/licenses/ORBITRON-LICENSE.txt) |
+| Press Start 2P | [PRESS-START-2P-LICENSE.txt](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/fonts/licenses/PRESS-START-2P-LICENSE.txt) |
+| Alegreya Sans | [OFL.txt](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/fonts/session/alegreya-sans/OFL.txt) |
+| Baloo Bhaijaan 2 | [OFL.txt](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/fonts/session/baloo-bhaijaan-2/OFL.txt) |
+| M PLUS Rounded 1c | [OFL.txt](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/fonts/session/m-plus-rounded-1c/OFL.txt) |
+| Noto Sans SC | [OFL.txt](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/fonts/session/noto-sans-sc/OFL.txt) |
+| Noto Sans TC | [OFL.txt](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/fonts/session/noto-sans-tc/OFL.txt) |
+| Noto Sans KR | [OFL.txt](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/fonts/session/noto-sans-kr/OFL.txt) |
 
-See the [font-file index](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/fonts/licenses/README.txt) and
+See the [font-file index](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/fonts/licenses/README.txt) and
 [session-font guide](frontend--public--assets--fonts--session) for filenames,
 script coverage and language-based selection. Keep the bundled copyright and OFL
 texts with redistributed font files.
 
 ## License entry points
 
-- [Code: MIT](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/LICENSE).
-- [Adventure/story content: CC BY-NC 4.0](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/LICENSE-CC-BY-NC-4.0).
+- [Code: MIT](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/LICENSE).
+- [Adventure/story content: CC BY-NC 4.0](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/LICENSE-CC-BY-NC-4.0).

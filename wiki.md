@@ -5,7 +5,7 @@ The repository documentation is the source of truth. The GitHub Wiki is a genera
 reading view of one reviewed, published source commit. Update the source documents,
 review the change and regenerate the Wiki from that same commit.
 
-The offline [exporter](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/scripts/export_wiki.py) only reads Git objects and writes
+The offline [exporter](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/scripts/export_wiki.py) only reads Git objects and writes
 an explicitly selected local directory. It never creates a remote page, performs
 an HTTP request, commits files or pushes a repository. No server, model or provider
 credentials are required to generate the pages.

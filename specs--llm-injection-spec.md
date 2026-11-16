@@ -6,7 +6,7 @@ counts depend on the game mode, enabled modules, provider output policy and retr
 path; they are not one universal three-call protocol.
 
 The orchestration owner is
-[`GameTurnManager`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/gameplay/manager.py). See the
+[`GameTurnManager`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/gameplay/manager.py). See the
 [sequence diagram](diagrams--game-session-loop) and
 [activity diagram](diagrams--game-session-loop-activity) for the main
 paths. Commands, combat, terminal reports and narration-only regeneration have
@@ -17,7 +17,7 @@ assembly, each state check and both NPC Personality routes in more detail.
 ## Mode-dependent resolution
 
 The authoritative mode policy is
-[`game_modes.py`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/core/game_modes.py). The usual paths are:
+[`game_modes.py`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/core/game_modes.py). The usual paths are:
 
 | Mode | Resolution before prose |
 | --- | --- |

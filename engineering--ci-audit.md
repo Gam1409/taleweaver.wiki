@@ -3,7 +3,7 @@
 
 ## Current workflow contract
 
-The [CI workflow](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/.github/workflows/ci.yml) runs independent checks with
+The [CI workflow](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/.github/workflows/ci.yml) runs independent checks with
 fail-fast disabled. Failures retain their exit status; logs piped to `tee` still
 fail their job. Python 3.12 and Node.js 22 are the CI environments.
 
@@ -11,7 +11,7 @@ fail their job. Python 3.12 and Node.js 22 are the CI environments.
 | --- | --- |
 | Backend | Ruff lint/format, full backend mypy, the pytest suite and the optional Concordia adapter matrix |
 | Frontend | ESLint, TypeScript, every `tests/*.test.mjs` file and the production build |
-| Security | Dependency audits and Python/JavaScript CodeQL in the [security workflow](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/.github/workflows/security.yml) |
+| Security | Dependency audits and Python/JavaScript CodeQL in the [security workflow](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/.github/workflows/security.yml) |
 
 Backend test jobs generate disposable signing/encryption keys and use isolated
 test databases. They do not need deployment credentials. Type, pytest/JUnit and

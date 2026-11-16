@@ -35,7 +35,7 @@ Both reading and refreshing suggestions check session ownership.
   HTTP responses, including typed commands, Russian text, and mobile layout.
 - The game-loop and content-language suites cover integration with normal turns.
   Current lint, type, test and build checks are defined in
-  [the CI workflow](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/.github/workflows/ci.yml); old branch diagnostic counts are
+  [the CI workflow](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/.github/workflows/ci.yml); old branch diagnostic counts are
   not the current type-checking baseline.
 
 No live model or image server was used for these checks.

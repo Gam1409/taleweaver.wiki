@@ -30,9 +30,9 @@ their measurements and proposed work are evidence from that snapshot.
 
 | Layer | Reference |
 | --- | --- |
-| Application release | [version.json](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/version.json): 0.7.1-beta |
-| NPC Personality module | [public module version](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/chpm/version.py): 1.2.0, independent of the app and saved-state schemas |
-| Adventure export format | [format owner](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/core/adventure_format.py): 1.3; the [catalog adapter](adventure-catalog) admits checked records through 1.3.1 |
+| Application release | [version.json](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/version.json): 0.7.1-beta |
+| NPC Personality module | [public module version](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/chpm/version.py): 1.2.0, independent of the app and saved-state schemas |
+| Adventure export format | [format owner](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/core/adventure_format.py): 1.3; the [catalog adapter](adventure-catalog) admits checked records through 1.3.1 |
 | Portable agent configuration | [contract v1](specs--agent-runtime): authored schemas/transport/negotiation; activation adapters and remote corpus ingestion remain separate integration work |
 | Saved subsystem schemas | Owned by their runtime modules; see [CHPM lifecycle](chpm-memory-lifecycle), [memory](memory-rag) and [checkpoint behavior](session-checkpoints) |
 
@@ -117,7 +117,7 @@ Current image setup and visual-state contracts. Screenshot galleries and example
 - [Visual prompt fidelity](diagnostics--visual-fidelity)
 - [NPC portrait presentation](npc-portrait-presentation)
 - [Portrait composition and regeneration](portrait-regeneration)
-- [Bundled font-file and license index](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/public/assets/fonts/licenses/README.txt)
+- [Bundled font-file and license index](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/public/assets/fonts/licenses/README.txt)
 - [Session fonts](frontend--public--assets--fonts--session)
 
 ## Authoring and formats
@@ -173,6 +173,7 @@ Source boundaries, diagrams, maintainer policies and documentation tooling.
 - [game session loop](diagrams--game-session-loop)
 - [game session loop activity](diagrams--game-session-loop-activity)
 - [Turn services and the API boundary](engineering--engine-boundary)
+- [Subsystem responsibilities and contracts](engineering--subsystem-contracts)
 - [Complete turn lifecycle: scene, state and NPC decisions](engineering--turn-lifecycle)
 - [Frontend request and stream contracts](engineering--frontend-transport)
 - [Narration flow guidance](engineering--narration-flow)
@@ -218,9 +219,9 @@ Plans, original research, dated audits, experiment reports and release announcem
 - [Neutral visual quality experiment](experiments--neutral-visual-quality)
 - [Ollama role implementation report](ollama-roles-report)
 - [RAG audit and implemented corrections](rag-audit-2026-11)
-- [Original CHPM research document (immutable source, Russian)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/research/chpm/CHPM_Research_Architecture_v0_2_RU.md)
+- [Original CHPM research document (immutable source, Russian)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/research/chpm/CHPM_Research_Architecture_v0_2_RU.md)
 - [CHPM research sources](research--chpm)
-- [compact-prompt.txt](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/research/rp-state-eval-2026-11-07/compact-prompt.txt)
+- [compact-prompt.txt](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/research/rp-state-eval-2026-11-07/compact-prompt.txt)
 - [RP state reconciliation: investigation and free-endpoint pilot](research--rp-state-reconciliation-2026-11-07)
 - [Interface parity review](reviews--interface-parity)
 
@@ -230,13 +231,13 @@ Plans, original research, dated audits, experiment reports and release announcem
   existence is not a claim that screenshots match every later interface revision.
 - [Runtime JSON Schemas and ADV examples](specs--agent-runtime#files-and-verification)
   belong to the portable authoring contract. ComfyUI examples include
-  [SDXL text](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/comfyui/sdxl-text-api.json), [SDXL reference](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/comfyui/sdxl-image-api.json)
-  and [FLUX.1 FP8 text](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/comfyui/flux1-fp8-text-api.json) workflows.
+  [SDXL text](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/comfyui/sdxl-text-api.json), [SDXL reference](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/comfyui/sdxl-image-api.json)
+  and [FLUX.1 FP8 text](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/comfyui/flux1-fp8-text-api.json) workflows.
 - [Research provenance](research--chpm) records hashes for the original
   paper and matrix. Preserve those source bytes. JSON/JSONL experiment results
   remain scoped to their adjacent report; they are not live provider configuration.
-- [Assets and attribution](Assets), the root [code](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/LICENSE) and
-  [story-content](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/LICENSE-CC-BY-NC-4.0) licenses, and bundled third-party notices
+- [Assets and attribution](Assets), the root [code](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/LICENSE) and
+  [story-content](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/LICENSE-CC-BY-NC-4.0) licenses, and bundled third-party notices
   retain their own licensing scope.
 
 ## Keeping guides current

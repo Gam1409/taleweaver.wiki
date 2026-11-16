@@ -3,7 +3,7 @@
 
 Use `poetry run alembic upgrade head` to initialize or update a database.
 Normal application startup does the same through the shared migration helper.
-Use the [read-only state inspector](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/scripts/inspect_state.py) to inspect a
+Use the [read-only state inspector](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/scripts/inspect_state.py) to inspect a
 configured installation before diagnosing state or import problems:
 
 ```sh

@@ -121,8 +121,8 @@ assets.
 
 ## Implementation and related guides
 
-- [WebUI model discovery](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/api/routes/config_api.py)
-- [Direct image adapter](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/media_local_images.py)
-- [Profile routing](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/image_profiles.py)
+- [WebUI model discovery](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/api/routes/config_api.py)
+- [Direct image adapter](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/media_local_images.py)
+- [Profile routing](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/image_profiles.py)
 - [Image tasks and ComfyUI templates](comfyui-task-templates)
 - [Debugging](in-game-debugging)

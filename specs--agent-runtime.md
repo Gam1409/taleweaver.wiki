@@ -154,7 +154,7 @@ private deliberation must not control the same NPC simultaneously. The scheduler
 proposes work; the host resolves actions and keeps the authoritative game clock.
 No alternative psychology state store or second simulation clock is introduced.
 
-The [session-state fragment](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/specs/agent_runtime/examples/session-state.fragment.json)
+The [session-state fragment](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/specs/agent_runtime/examples/session-state.fragment.json)
 uses current validated CHPM and Living World schemas. It is illustrative save
 content, not an importable adventure or a universal cross-engine save standard.
 State versions (`__chpm__` currently 6, core projection 4, Living World 1) remain
@@ -213,11 +213,11 @@ That preparation action still does not publish an adventure online.
 
 ## Files and verification
 
-- [Adventure JSON Schema](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/specs/agent_runtime/v1.schema.json)
-- [NPC JSON Schema](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/specs/agent_runtime/npc-v1.schema.json)
-- [Minimal adventure](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/specs/agent_runtime/examples/minimal.adv)
-- [All configuration sections](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/specs/agent_runtime/examples/full.adv)
-- [Unsupported future-version transport example](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/specs/agent_runtime/examples/unknown-version.adv)
+- [Adventure JSON Schema](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/specs/agent_runtime/v1.schema.json)
+- [NPC JSON Schema](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/specs/agent_runtime/npc-v1.schema.json)
+- [Minimal adventure](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/specs/agent_runtime/examples/minimal.adv)
+- [All configuration sections](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/specs/agent_runtime/examples/full.adv)
+- [Unsupported future-version transport example](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/specs/agent_runtime/examples/unknown-version.adv)
 
 Regenerate schemas with `poetry run python -m scripts.export_agent_runtime_schema`.
 Tests cover strict versions, feature dependencies, unknown/null preservation,

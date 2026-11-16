@@ -5,7 +5,7 @@
 > Failure counts, model timings, branch paths and paused experiments describe that
 > work, not current `main`. For current configuration use [Ollama roles](ollama-roles),
 > [provider network policy](provider-network-policy) and the current
-> [CI workflow](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/.github/workflows/ci.yml).
+> [CI workflow](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/.github/workflows/ci.yml).
 
 Base: `3641ff71ef6ed17265d5d28bdce2863987f4cb92`. Branch: `feat/ollama-role-settings`, stacked on the earlier custom OpenAI-compatible endpoint feature. No dependency lock file or database schema changes.
 

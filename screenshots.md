@@ -36,9 +36,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### Adventure Library (`library.jpg`)
 
-[![Adventure Library](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/small/library.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/library.jpg)
+[![Adventure Library](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/small/library.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/library.jpg)
 
-* **Filename**: [`docs/screenshots/library.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/library.jpg)
+* **Filename**: [`docs/screenshots/library.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/library.jpg)
 * **View**: Main Adventure Hub & Campaign Selector
 * **Description**:
   The central portal for browsing and managing adventures. Players can explore curated campaigns, community modules, and locally generated scenarios. Each adventure card presents custom cover artwork, setting summaries, play session statistics, and action triggers to start, resume, clone, or open the campaign directly inside the World Editor.
@@ -47,9 +47,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### World Generator (`generator.jpg`)
 
-[![World Generator](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/small/generator.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/generator.jpg)
+[![World Generator](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/small/generator.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/generator.jpg)
 
-* **Filename**: [`docs/screenshots/generator.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/generator.jpg)
+* **Filename**: [`docs/screenshots/generator.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/generator.jpg)
 * **View**: AI-Powered World Generation Setup
 * **Description**:
   The creative initiation console for generating fully fleshed-out RPG adventures from natural language prompts. Users can configure narrative genre, thematic tone, visual art styles (such as dark fantasy, retro pulp, or cyberpunk), quest complexity, and world scope before the LLM synthesis pipeline constructs scenes, inhabitants, items, and initial storylines.
@@ -58,9 +58,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### Adventure Gameplay (`gameplay.jpg`)
 
-[![Adventure Gameplay](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/small/gameplay.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/gameplay.jpg)
+[![Adventure Gameplay](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/small/gameplay.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/gameplay.jpg)
 
-* **Filename**: [`docs/screenshots/gameplay.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/gameplay.jpg)
+* **Filename**: [`docs/screenshots/gameplay.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/gameplay.jpg)
 * **View**: Interactive Comic-Strip Storytelling Interface
 * **Description**:
   The primary gameplay screen combining generative narrative prose with an illustrated comic-strip presentation. Responses from the omniscient AI Gamemaster and non-player characters are rendered with expressive portrait avatars, scene environment illustrations, integrated text-to-speech audio controls, and an input action bar for free-form roleplay or suggested decisions.
@@ -69,9 +69,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### Character Sheet & Backpack (`character-sheet.jpg`)
 
-[![Character Sheet](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/small/character-sheet.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/character-sheet.jpg)
+[![Character Sheet](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/small/character-sheet.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/character-sheet.jpg)
 
-* **Filename**: [`docs/screenshots/character-sheet.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/character-sheet.jpg)
+* **Filename**: [`docs/screenshots/character-sheet.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/character-sheet.jpg)
 * **View**: Protagonist Attributes & Inventory Modal
 * **Description**:
   A comprehensive HUD displaying the protagonist's core status. It provides real-time gauges for Health Points (HP), Stamina (STA), and Mana Points (MP), active status effects or ailments, equipped gear slots (such as weapons and armor), and an interactive 24-slot backpack grid for managing acquired potions, quest items, and treasures.
@@ -80,9 +80,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### Combat Encounter Dialog (`combat-dialog.jpg`)
 
-[![Combat Dialog](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/small/combat-dialog.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/combat-dialog.jpg)
+[![Combat Dialog](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/small/combat-dialog.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/combat-dialog.jpg)
 
-* **Filename**: [`docs/screenshots/combat-dialog.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/combat-dialog.jpg)
+* **Filename**: [`docs/screenshots/combat-dialog.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/combat-dialog.jpg)
 * **View**: Turn-Based Tactical Combat System
 * **Description**:
   The battle encounter modal engaged when entering combat with hostile entities. It displays combatant vitals, tactical actions (basic attack, defense stance, spellcasting, fleeing), and a transparent combat chronicle logging turn-by-turn dice roll outcomes, hit modifiers, and applied status damage.
@@ -91,9 +91,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### Loot & Container Dialog (`loot-dialog.jpg`)
 
-[![Loot Dialog](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/small/loot-dialog.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/loot-dialog.jpg)
+[![Loot Dialog](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/small/loot-dialog.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/loot-dialog.jpg)
 
-* **Filename**: [`docs/screenshots/loot-dialog.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/loot-dialog.jpg)
+* **Filename**: [`docs/screenshots/loot-dialog.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/loot-dialog.jpg)
 * **View**: Container Inspection & Spoils Modal
 * **Description**:
   An interaction modal displayed when searching environmental containers, chests, or fallen adversaries. Features rich item cards with rarity tiers, descriptive lore, and quick-action buttons allowing players to inspect specific items, retrieve individual relics, or transfer all contents into their backpack.
@@ -104,9 +104,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### Editor: Scenes Workbench (`editor-scenes.jpg`)
 
-[![Editor Scenes](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/small/editor-scenes.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/editor-scenes.jpg)
+[![Editor Scenes](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/small/editor-scenes.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/editor-scenes.jpg)
 
-* **Filename**: [`docs/screenshots/editor-scenes.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/editor-scenes.jpg)
+* **Filename**: [`docs/screenshots/editor-scenes.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/editor-scenes.jpg)
 * **View**: World Editor &mdash; Scenes Tab
 * **Description**:
   The worldbuilding hub for defining and organizing locations. Authors can craft scene descriptions, specify ambient lighting and environmental sound cues, establish starting scene anchors, and configure directional exits and conditional travel gates between adjacent chambers.
@@ -115,9 +115,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### Editor: Inhabitants Workbench (`editor-npcs.jpg`)
 
-[![Editor Inhabitants](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/small/editor-npcs.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/editor-npcs.jpg)
+[![Editor Inhabitants](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/small/editor-npcs.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/editor-npcs.jpg)
 
-* **Filename**: [`docs/screenshots/editor-npcs.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/editor-npcs.jpg)
+* **Filename**: [`docs/screenshots/editor-npcs.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/editor-npcs.jpg)
 * **View**: World Editor &mdash; Inhabitants Tab
 * **Description**:
   The NPC and creature management workshop. Creators can define character backstories, roleplaying motivations, tone profiles, starting scene assignments, combat stats, faction relationships, and inventory loadouts to power lifelike generative interactions.
@@ -126,9 +126,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### Editor: Items & Objects (`editor-items.jpg`)
 
-[![Editor Items](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/small/editor-items.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/editor-items.jpg)
+[![Editor Items](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/small/editor-items.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/editor-items.jpg)
 
-* **Filename**: [`docs/screenshots/editor-items.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/editor-items.jpg)
+* **Filename**: [`docs/screenshots/editor-items.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/editor-items.jpg)
 * **View**: World Editor &mdash; Items Tab
 * **Description**:
   The item cataloging workbench for managing weapons, consumables, lore scrolls, containers, and environmental switches. Creators can define pickup constraints, usability requirements, item effects, and interactive scripting hooks.
@@ -137,9 +137,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### Editor: World Map View (`editor-map.jpg`)
 
-[![Editor Map](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/small/editor-map.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/editor-map.jpg)
+[![Editor Map](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/small/editor-map.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/editor-map.jpg)
 
-* **Filename**: [`docs/screenshots/editor-map.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/editor-map.jpg)
+* **Filename**: [`docs/screenshots/editor-map.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/editor-map.jpg)
 * **View**: World Editor &mdash; Map Topology Graph
 * **Description**:
   An interactive, zoomable node graph visualizing the adventure's spatial structure. Displays all rooms as interconnected nodes, highlights the campaign's starting scene, identifies locked passageways, and allows creators to review spatial flow and identify orphan locations or unreachable areas.
@@ -148,9 +148,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### Editor: Event Scripts Engine (`editor-script-engine.jpg`)
 
-[![Editor Scripts](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/small/editor-script-engine.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/editor-script-engine.jpg)
+[![Editor Scripts](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/small/editor-script-engine.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/editor-script-engine.jpg)
 
-* **Filename**: [`docs/screenshots/editor-script-engine.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/editor-script-engine.jpg)
+* **Filename**: [`docs/screenshots/editor-script-engine.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/editor-script-engine.jpg)
 * **View**: World Editor &mdash; Python-Syntax Script Engine
 * **Description**:
   A safe, sandboxed scripting console for complex game mechanics and quest puzzles. Authors can write custom Python-syntax logic triggered by game events (e.g., scene entry, turn completion, item usage) using the standard TaleWeaver runtime API (`tw.vars`, `tw.player`, `tw.story`).
@@ -159,9 +159,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### Editor: Adventure Validation (`editor-validation.jpg`)
 
-[![Editor Validation](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/small/editor-validation.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/editor-validation.jpg)
+[![Editor Validation](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/small/editor-validation.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/editor-validation.jpg)
 
-* **Filename**: [`docs/screenshots/editor-validation.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/editor-validation.jpg)
+* **Filename**: [`docs/screenshots/editor-validation.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/editor-validation.jpg)
 * **View**: World Editor &mdash; Dual-Tier Validation Suite
 * **Description**:
   An automated quality assurance suite that inspects adventures for structural integrity (missing keys, dead exits, invalid links) and uses LLM semantic validation to flag narrative plot holes, conflicting puzzle clues, or narrative dead-ends. Includes one-click AI fix suggestions to resolve inconsistencies directly.
@@ -172,9 +172,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### Intro Video Banner (`taleweaver_logo_with_playbutton.jpg`)
 
-[![Intro Video Banner](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/taleweaver_logo_with_playbutton.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/taleweaver_logo_with_playbutton.jpg)
+[![Intro Video Banner](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/taleweaver_logo_with_playbutton.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/taleweaver_logo_with_playbutton.jpg)
 
-* **Filename**: [`docs/screenshots/taleweaver_logo_with_playbutton.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/taleweaver_logo_with_playbutton.jpg)
+* **Filename**: [`docs/screenshots/taleweaver_logo_with_playbutton.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/taleweaver_logo_with_playbutton.jpg)
 * **View**: Video Teaser / Gameplay Showcase Graphic
 * **Description**:
   Promotional artwork featuring the TaleWeaver golden tome and celestial quill logo overlaid with a media play symbol. Retained as upstream promotional artwork; it is not the current fork README banner.
@@ -183,9 +183,9 @@ This document provides concise overviews and explanations for each screenshot lo
 
 ### Official Logo & Brand Banner (`taleweaver_logo_with_title.jpg`)
 
-[![Official Brand Banner](https://raw.githubusercontent.com/Gam1409/taleweaver/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/taleweaver_logo_with_title.jpg)](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/taleweaver_logo_with_title.jpg)
+[![Official Brand Banner](https://raw.githubusercontent.com/Gam1409/taleweaver/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/taleweaver_logo_with_title.jpg)](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/taleweaver_logo_with_title.jpg)
 
-* **Filename**: [`docs/screenshots/taleweaver_logo_with_title.jpg`](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/screenshots/taleweaver_logo_with_title.jpg)
+* **Filename**: [`docs/screenshots/taleweaver_logo_with_title.jpg`](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/screenshots/taleweaver_logo_with_title.jpg)
 * **View**: Official Key Art & Brand Identity Banner
 * **Description**:
   The high-resolution key art for TaleWeaver, highlighting the gilded grimoire emblem, all-seeing eye feather quill, illuminated golden typography, and the core motto: *"Weave infinite adventures."*

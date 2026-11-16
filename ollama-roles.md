@@ -78,10 +78,10 @@ your own forwarding and container route before relying on a long generation.
 
 ## Implementation owners
 
-- [Role/provider/model resolution](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/core/llm_roles.py).
-- [Ollama override validation and defaults](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/core/ollama_role_config.py).
-- [Shared LLM router](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/core/llm_router.py).
-- [Role connection UI](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/src/components/admin/OllamaRoleSettings.vue).
+- [Role/provider/model resolution](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/core/llm_roles.py).
+- [Ollama override validation and defaults](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/core/ollama_role_config.py).
+- [Shared LLM router](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/core/llm_router.py).
+- [Role connection UI](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/src/components/admin/OllamaRoleSettings.vue).
 
 The [original 30-call-site audit](ollama-roles-report#original-call-site-audit-historical)
 is retained as a historical implementation record. Its old file locations and

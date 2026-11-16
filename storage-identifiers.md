@@ -51,7 +51,7 @@ upload, rename and reload.
 Fixtures include several scripts and a Unicode data-directory name. External
 LLM/image/audio providers are mocked; these checks do not establish live GPU quality
 or execution on every operating system. Current lint, types, tests and builds are
-defined in [CI](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/.github/workflows/ci.yml), rather than the old branch's diagnostic
+defined in [CI](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/.github/workflows/ci.yml), rather than the old branch's diagnostic
 counts.
 
 Restart the backend after updating before retrying a failed export. Existing

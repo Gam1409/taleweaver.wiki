@@ -142,8 +142,8 @@ identical processing by every other provider.
 
 ## Examples and validation
 
-The repository retains [SDXL text](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/comfyui/sdxl-text-api.json), [SDXL img2img](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/comfyui/sdxl-image-api.json)
-and [combined FLUX.1 FP8](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/docs/comfyui/flux1-fp8-text-api.json) API examples. Their literal model
+The repository retains [SDXL text](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/comfyui/sdxl-text-api.json), [SDXL img2img](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/comfyui/sdxl-image-api.json)
+and [combined FLUX.1 FP8](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/docs/comfyui/flux1-fp8-text-api.json) API examples. Their literal model
 filenames must match your server. Task templates are the broader current catalogue;
 these example files are not a separate guarantee of installed dependencies.
 
@@ -157,11 +157,11 @@ custom nodes and task before using a generated image as an identity reference.
 
 ## Implementation owners
 
-- [Preset/workflow contracts](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/core/comfyui_config.py) and
-  [task recipe catalogue](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/core/comfyui_task_templates.py).
-- [Editor JSON conversion](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/frontend/src/services/comfyEditorImport.ts).
-- [ComfyUI transport](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/comfyui_client.py) and
-  [visual output limits](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/core/visual_limits.py).
-- [Moment generation routing](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/scene_illustrations/generation.py)
-  and [saved-plan preparation](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/scene_illustrations/plan_preparation.py).
-- [Session portrait generation](https://github.com/Gam1409/taleweaver/blob/074eab80450cbc412047ad6af6063c83daebcd45/backend/engine/session_portraits.py).
+- [Preset/workflow contracts](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/core/comfyui_config.py) and
+  [task recipe catalogue](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/core/comfyui_task_templates.py).
+- [Editor JSON conversion](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/frontend/src/services/comfyEditorImport.ts).
+- [ComfyUI transport](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/comfyui_client.py) and
+  [visual output limits](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/core/visual_limits.py).
+- [Moment generation routing](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/scene_illustrations/generation.py)
+  and [saved-plan preparation](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/scene_illustrations/plan_preparation.py).
+- [Session portrait generation](https://github.com/Gam1409/taleweaver/blob/7ca68ab00be0033398e9f36ec68b7a6a276edf66/backend/engine/session_portraits.py).
